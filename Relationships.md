@@ -1,0 +1,1 @@
+Black belts always seem to be banging the hottest chick in any BJJ gym. White belts are horny too!
